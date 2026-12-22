@@ -2,7 +2,7 @@
   "name": "Keyflux",
   "version": "1.5.0",
   "date": "2026-12-16",
-  "url": "https://github.com/Sollama123/Keyflux",
-  "download": "https://sollama123.github.io/Keyflux/app.html",
+  "url": "https://github.com/macforgehq/Keyflux",
+  "download": "https://macforgehq.github.io/Keyflux/app.html",
   "notes": "Daily Practice: the coach now prescribes a fresh session every day and keeps a streak. The card on the right shows today's plan (warm-up, weak-key focus, finisher) with one-click start, auto-advance through the blocks and a 🔥 day counter — built offline from your telemetry, or written by the AI coach with the new \"daily\" action. Say \"what's my daily?\" or \"set today's practice\"."
 }
