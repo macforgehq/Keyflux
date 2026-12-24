@@ -4,7 +4,7 @@
 
 Keyflux is a single, self-contained HTML file. No build step, no npm, no bundler, no server — open it and type. It pairs a fast, strict, real-world typing engine with deep telemetry (keystroke heatmap, bigram latency, finger-transition analysis), a ghost pacer you race in real time, a zero-dependency Web Audio key-sound synthesizer, a **Practice Lab** that generates drills from the exact keys you fumble, a data-driven **Improvement Roadmap**, and a live **AI coach** that reads your telemetry, writes a plan to fix it, **chats with you** about your typing — and **actually runs the plan**: it starts drills, sets your pacer, and executes multi-drill **workouts** on a timer. Use your own OpenRouter key, or point it at a **free local model** with no key at all.
 
-> **Live:** [landing & features](https://macforgehq.github.io/Keyflux/) · [launch the app](https://macforgehq.github.io/Keyflux/app.html) · [source](https://github.com/macforgehq/Keyflux)
+> **Live:** [landing & features](https://macshed.github.io/Keyflux/) · [launch the app](https://macshed.github.io/Keyflux/app.html) · [source](https://github.com/macshed/Keyflux)
 
 ![Keyflux — mid-test](docs/hero.png)
 
@@ -179,7 +179,7 @@ Reachable from the topbar **⚙ Settings** button, the sidebar, or `⌘K → Set
 There is nothing to install. The web app is `app.html`; `index.html` is the marketing/landing page that links to it.
 
 ```bash
-git clone https://github.com/macforgehq/Keyflux.git
+git clone https://github.com/macshed/Keyflux.git
 cd Keyflux
 open app.html             # macOS — the actual app
 xdg-open app.html         # Linux
